@@ -1,0 +1,1 @@
+import{H as a,c as s,M as o,u as n,Z as r}from"./index-BgYTrG7g.js";const l=["title","aria-label"],u={__name:"GlossaryButton",props:{term:String},setup(t){return(i,e)=>(a(),s("button",{type:"button",class:"glq",title:"What does "+t.term+" mean?","aria-label":"What does "+t.term+" mean?",onClick:e[0]||(e[0]=o(m=>n(r)(t.term),["stop"]))},"?",8,l))}};export{u as _};
